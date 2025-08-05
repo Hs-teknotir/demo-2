@@ -1,0 +1,456 @@
+<html class="scroll-smooth" lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   DIMSUM - The Best Dimsum in Jatinangor!
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   body {
+      font-family: "Poppins", sans-serif;
+      background: #fff7ed;
+    }
+    #floating-order-btn {
+      box-shadow: 0 10px 20px -5px rgb(220 38 38 / 0.6),
+        0 6px 6px -3px rgb(220 38 38 / 0.4);
+      z-index: 9999;
+    }
+    /* Scrollbar for testimonials */
+    #testimonials-container::-webkit-scrollbar {
+      height: 8px;
+    }
+    #testimonials-container::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    #testimonials-container::-webkit-scrollbar-thumb {
+      background-color: #fbbf24;
+      border-radius: 10px;
+    }
+  </style>
+ </head>
+ <body class="text-gray-900 relative">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-gradient-to-r from-red-700 via-yellow-400 to-yellow-500 shadow-lg">
+   <nav aria-label="Primary Navigation" class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <a class="text-white font-extrabold text-3xl tracking-widest drop-shadow-lg select-none" href="#home">
+     DIMSUM
+    </a>
+    <button aria-expanded="false" aria-label="Toggle menu" class="md:hidden text-yellow-100 focus:outline-none" id="menu-btn">
+     <i class="fas fa-bars fa-lg">
+     </i>
+    </button>
+    <ul class="hidden md:flex space-x-12 text-yellow-100 font-semibold tracking-wide uppercase text-sm" id="nav-links">
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#home">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#about">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#menu">
+       Produk Kami
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#testimonials">
+       Testimoni
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#order">
+       Cara Pemesanan
+      </a>
+     </li>
+     <li>
+      <a class="hover:text-yellow-200 transition duration-300 ease-in-out" href="#contact">
+       Lokasi &amp; Kontak
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <div class="hidden md:hidden bg-red-700 bg-opacity-90 backdrop-blur-sm px-6 py-4" id="mobile-menu">
+    <ul class="flex flex-col space-y-5 text-yellow-100 font-semibold tracking-wide uppercase text-base">
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#home">
+       Beranda
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#about">
+       Tentang Kami
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#menu">
+       Produk Kami
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#testimonials">
+       Testimoni
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#order">
+       Cara Pemesanan
+      </a>
+     </li>
+     <li>
+      <a class="block hover:text-yellow-300 transition" href="#contact">
+       Lokasi &amp; Kontak
+      </a>
+     </li>
+    </ul>
+   </div>
+  </header>
+  <!-- Floating Order Button -->
+  <a aria-label="Pesan Sekarang via WhatsApp" class="fixed bottom-6 right-6 bg-red-600 hover:bg-red-700 text-yellow-100 font-extrabold py-4 px-6 rounded-full shadow-lg flex items-center gap-3 transition duration-300 ease-in-out" href="https://wa.me/6281234567890" id="floating-order-btn" rel="noopener" target="_blank">
+   <i class="fab fa-whatsapp fa-2x">
+   </i>
+   <span class="hidden sm:inline-block text-lg select-none">
+    Pesan Sekarang
+   </span>
+  </a>
+  <main class="pt-28">
+   <!-- Hero Section -->
+   <section class="bg-gradient-to-r from-red-700 via-yellow-400 to-yellow-500 text-yellow-50" id="home">
+    <div class="max-w-7xl mx-auto px-6 py-28 flex flex-col md:flex-row items-center gap-16">
+     <div class="md:w-1/2 text-center md:text-left space-y-6">
+      <h1 class="text-5xl md:text-7xl font-extrabold leading-tight drop-shadow-lg tracking-tight">
+       Rasakan Sensasi
+       <br/>
+       <span class="text-yellow-300">
+        Dimsum Terbaik
+       </span>
+       di Jatinangor!
+      </h1>
+      <p class="text-lg md:text-xl font-semibold drop-shadow-md max-w-lg mx-auto md:mx-0">
+       Sedia Dimsum Frozen Berbagai Varian.
+       <br/>
+       Enak, Praktis, dan Siap Masuk Freezer Anda!
+      </p>
+      <a class="inline-flex items-center gap-5 bg-yellow-100 text-red-700 font-bold py-4 px-12 rounded-full shadow-xl hover:bg-yellow-200 transition duration-300 ease-in-out text-lg select-none" href="https://wa.me/6281234567890" rel="noopener" target="_blank">
+       <i class="fab fa-whatsapp fa-lg">
+       </i>
+       Pesan Sekarang via WhatsApp
+      </a>
+     </div>
+     <div class="md:w-1/2 flex justify-center">
+      <img alt="Close-up dimsum frozen berwarna merah dan kuning keemasan, tersusun rapi di piring putih dengan latar belakang kayu gelap" class="rounded-3xl shadow-2xl w-full max-w-md object-cover" height="400" loading="lazy" src="https://storage.googleapis.com/a1aa/image/7ab56ee0-64dc-40ea-777c-17d042032788.jpg" width="600"/>
+     </div>
+    </div>
+    <svg class="absolute bottom-0 left-0 w-full" fill="none" viewbox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg">
+     <path d="M0 120L1440 0V120H0Z" fill="#fff7ed">
+     </path>
+    </svg>
+   </section>
+   <!-- About Section -->
+   <section class="max-w-5xl mx-auto px-6 py-20 text-center md:text-left" id="about">
+    <h2 class="text-4xl font-extrabold text-red-700 mb-12 tracking-wide uppercase">
+     Tentang Kami
+    </h2>
+    <div class="space-y-8 text-yellow-900 text-lg md:text-xl font-medium max-w-4xl mx-auto md:mx-0 leading-relaxed">
+     <p>
+      DIMSUM adalah brand lokal yang menghadirkan berbagai pilihan dimsum
+          frozen berkualitas dengan cita rasa autentik dan harga terjangkau.
+          Kami melayani pemesanan online dan siap kirim ke seluruh Jatinangor.
+          Cita rasa restoran, tapi bisa dinikmati dari rumah.
+     </p>
+     <p>
+      Berdiri dari kecintaan pada kuliner khas Asia, kami berkomitmen
+          menjaga kualitas, kebersihan, dan rasa terbaik di setiap produk yang
+          kami sajikan. Semua produk kami halal dan dibuat dengan bahan pilihan
+          terbaik.
+     </p>
+    </div>
+   </section>
+   <!-- Menu Section -->
+   <section class="bg-yellow-50 py-20 px-6 max-w-7xl mx-auto rounded-3xl shadow-lg" id="menu">
+    <h2 class="text-4xl font-extrabold text-red-700 mb-14 text-center tracking-wide uppercase">
+     Produk Kami
+    </h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-12 max-w-6xl mx-auto">
+     <!-- Product Card Template -->
+     <article aria-label="Siomay Ayam, paket 10 pcs harga 35 ribu rupiah, best seller" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 relative group" tabindex="0">
+      <img alt="Siomay ayam frozen, potongan dimsum berwarna kuning keemasan dengan tekstur lembut" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/c561558b-b1d7-46d4-b3a4-0a519f13dd9b.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Siomay Ayam
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 10 pcs - Rp 35.000
+      </p>
+      <span class="absolute top-4 right-4 bg-yellow-400 text-red-700 font-bold text-xs px-3 py-1 rounded-full shadow select-none">
+       Best Seller
+      </span>
+     </article>
+     <article aria-label="Siomay Udang, paket 10 pcs harga 45 ribu rupiah, best seller" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 relative group" tabindex="0">
+      <img alt="Siomay udang frozen, dimsum berwarna oranye dengan isi udang segar" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/14ac3809-fb68-4ab9-0848-3f421267110e.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Siomay Udang
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 10 pcs - Rp 45.000
+      </p>
+      <span class="absolute top-4 right-4 bg-yellow-400 text-red-700 font-bold text-xs px-3 py-1 rounded-full shadow select-none">
+       Best Seller
+      </span>
+     </article>
+     <article aria-label="Hakau, paket 10 pcs harga 50 ribu rupiah" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 group" tabindex="0">
+      <img alt="Hakau frozen, pangsit udang transparan dengan isi udang merah muda" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/2be42fdc-559b-4e83-a277-a6cdb49ab33d.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Hakau
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 10 pcs - Rp 50.000
+      </p>
+     </article>
+     <article aria-label="Lumpia Udang, paket 8 pcs harga 40 ribu rupiah, baru" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 relative group" tabindex="0">
+      <img alt="Lumpia udang frozen, kulit lumpia renyah berwarna keemasan dengan isi udang" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/cd6f7feb-bf0a-421c-73ef-8c3e016c398e.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Lumpia Udang
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 8 pcs - Rp 40.000
+      </p>
+      <span class="absolute top-4 left-4 bg-red-600 text-yellow-100 font-bold text-xs px-3 py-1 rounded-full shadow select-none">
+       Baru!
+      </span>
+     </article>
+     <article aria-label="Pao Cokelat, paket 6 pcs harga 30 ribu rupiah, baru" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 relative group" tabindex="0">
+      <img alt="Pao cokelat frozen, roti kukus putih dengan isi cokelat leleh" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/0656a464-1661-42b1-5a9a-a238035f680e.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Pao Cokelat
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 6 pcs - Rp 30.000
+      </p>
+      <span class="absolute top-4 left-4 bg-red-600 text-yellow-100 font-bold text-xs px-3 py-1 rounded-full shadow select-none">
+       Baru!
+      </span>
+     </article>
+     <article aria-label="Pao Ayam, paket 6 pcs harga 30 ribu rupiah" class="bg-white rounded-3xl shadow-lg p-6 flex flex-col items-center text-center hover:scale-105 transition-transform duration-300 group" tabindex="0">
+      <img alt="Pao ayam frozen, roti kukus putih dengan isi ayam berbumbu" class="w-36 h-36 rounded-xl object-cover mb-5 shadow-md group-hover:scale-105 transition-transform duration-300" height="150" loading="lazy" src="https://storage.googleapis.com/a1aa/image/1c3a4219-8dfd-43c0-b762-637db4b58e85.jpg" width="150"/>
+      <h3 class="text-xl font-semibold text-red-700 mb-1">
+       Pao Ayam
+      </h3>
+      <p class="text-yellow-900 font-semibold mb-2">
+       Paket 6 pcs - Rp 30.000
+      </p>
+     </article>
+    </div>
+   </section>
+   <!-- Testimonials Section -->
+   <section aria-label="Testimoni Pelanggan" class="max-w-7xl mx-auto px-6 py-20 text-center" id="testimonials">
+    <h2 class="text-4xl font-extrabold text-red-700 mb-14 tracking-wide uppercase">
+     Testimoni Pelanggan
+    </h2>
+    <div class="flex space-x-8 overflow-x-auto max-w-6xl mx-auto pb-4 px-2" id="testimonials-container" tabindex="0">
+     <article aria-label="Testimoni dari Sari W, ibu rumah tangga" class="bg-yellow-50 rounded-3xl p-8 shadow-lg flex-shrink-0 w-80 flex flex-col justify-between hover:shadow-2xl transition-shadow duration-300" tabindex="0">
+      <p class="italic mb-6 text-lg leading-relaxed text-yellow-900">
+       “Dimsum-nya enak banget, praktis dan rasanya seperti di restoran!
+            Cocok buat bekal anak saya.”
+      </p>
+      <div class="flex items-center gap-4">
+       <img alt="Foto profil pelanggan wanita muda tersenyum dengan latar belakang dapur rumah" class="w-14 h-14 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/bede1337-c53c-4b3b-5897-a81d572e2622.jpg" width="60"/>
+       <div class="text-left">
+        <h3 class="font-bold text-red-700">
+         Sari W.
+        </h3>
+        <p class="text-yellow-800 text-sm">
+         Ibu Rumah Tangga
+        </p>
+        <div aria-label="Rating 4.5 dari 5 bintang" class="flex text-yellow-600 mt-1">
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star-half-alt">
+         </i>
+        </div>
+       </div>
+      </div>
+     </article>
+     <article aria-label="Testimoni dari Budi H, karyawan swasta" class="bg-yellow-50 rounded-3xl p-8 shadow-lg flex-shrink-0 w-80 flex flex-col justify-between hover:shadow-2xl transition-shadow duration-300" tabindex="0">
+      <p class="italic mb-6 text-lg leading-relaxed text-yellow-900">
+       “Saya suka varian siomay udangnya, selalu stok di freezer. Harga
+            terjangkau dan kualitas oke.”
+      </p>
+      <div class="flex items-center gap-4">
+       <img alt="Foto profil pelanggan pria dewasa tersenyum dengan latar belakang rak dapur dan tanaman hias" class="w-14 h-14 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/521a0fbd-a617-48d5-9001-1ef806ea8486.jpg" width="60"/>
+       <div class="text-left">
+        <h3 class="font-bold text-red-700">
+         Budi H.
+        </h3>
+        <p class="text-yellow-800 text-sm">
+         Karyawan Swasta
+        </p>
+        <div aria-label="Rating 5 dari 5 bintang" class="flex text-yellow-600 mt-1">
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+        </div>
+       </div>
+      </div>
+     </article>
+     <article aria-label="Testimoni dari Dewi L, mahasiswi" class="bg-yellow-50 rounded-3xl p-8 shadow-lg flex-shrink-0 w-80 flex flex-col justify-between hover:shadow-2xl transition-shadow duration-300" tabindex="0">
+      <p class="italic mb-6 text-lg leading-relaxed text-yellow-900">
+       “Lumpia udangnya renyah dan isiannya banyak. Pas banget buat
+            camilan keluarga.”
+      </p>
+      <div class="flex items-center gap-4">
+       <img alt="Foto profil pelanggan wanita dewasa tersenyum dengan latar belakang ruang tamu minimalis" class="w-14 h-14 rounded-full object-cover shadow" height="60" loading="lazy" src="https://storage.googleapis.com/a1aa/image/c3d546cb-fd03-4c07-3d7c-6a556652ec90.jpg" width="60"/>
+       <div class="text-left">
+        <h3 class="font-bold text-red-700">
+         Dewi L.
+        </h3>
+        <p class="text-yellow-800 text-sm">
+         Mahasiswi
+        </p>
+        <div aria-label="Rating 3.5 dari 5 bintang" class="flex text-yellow-600 mt-1">
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star">
+         </i>
+         <i class="fas fa-star-half-alt">
+         </i>
+         <i class="far fa-star">
+         </i>
+        </div>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <!-- Order Section -->
+   <section class="max-w-4xl mx-auto px-6 py-20 text-center bg-white rounded-3xl shadow-lg" id="order">
+    <h2 class="text-4xl font-extrabold text-red-700 mb-12 tracking-wide uppercase">
+     Cara Pemesanan
+    </h2>
+    <ol class="list-decimal list-inside text-yellow-900 text-lg md:text-xl font-medium max-w-xl mx-auto space-y-8 text-left leading-relaxed">
+     <li>
+      Pilih varian dimsum favorit Anda dari menu produk kami.
+     </li>
+     <li>
+      Hubungi kami via WhatsApp dengan klik tombol "Pesan Sekarang" di
+          bawah atau tombol floating.
+     </li>
+     <li>
+      Sampaikan pesanan dan alamat pengiriman Anda di area Jatinangor.
+     </li>
+     <li>
+      Lakukan pembayaran sesuai instruksi dan tunggu pesanan sampai di
+          rumah Anda.
+     </li>
+    </ol>
+    <div aria-label="Tombol pemesanan" class="mt-14 flex justify-center gap-8 flex-wrap" role="group">
+     <a aria-label="Pesan via WhatsApp" class="inline-flex items-center gap-4 bg-red-600 hover:bg-red-700 text-yellow-100 font-extrabold py-4 px-12 rounded-full shadow-lg transition duration-300 ease-in-out text-lg select-none" href="https://wa.me/6281234567890" rel="noopener" target="_blank">
+      <i class="fab fa-whatsapp fa-lg">
+      </i>
+      Pesan via WhatsApp
+     </a>
+     <a aria-label="Beli di Shopee" class="inline-flex items-center gap-4 bg-yellow-400 hover:bg-yellow-500 text-red-700 font-extrabold py-4 px-12 rounded-full shadow-lg transition duration-300 ease-in-out text-lg select-none" href="https://shopee.co.id/shop/123456789" rel="noopener" target="_blank">
+      <i class="fas fa-shopping-bag fa-lg">
+      </i>
+      Beli di Shopee
+     </a>
+     <a aria-label="Beli di Tokopedia" class="inline-flex items-center gap-4 bg-yellow-400 hover:bg-yellow-500 text-red-700 font-extrabold py-4 px-12 rounded-full shadow-lg transition duration-300 ease-in-out text-lg select-none" href="https://tokopedia.com/shop/123456789" rel="noopener" target="_blank">
+      <i class="fas fa-shopping-cart fa-lg">
+      </i>
+      Beli di Tokopedia
+     </a>
+    </div>
+   </section>
+   <!-- Contact Section -->
+   <section class="bg-gradient-to-r from-red-700 via-yellow-400 to-yellow-500 py-20 text-yellow-100" id="contact">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+     <h2 class="text-4xl font-extrabold mb-10 tracking-wide drop-shadow-lg uppercase">
+      Lokasi &amp; Kontak
+     </h2>
+     <p class="text-lg md:text-xl font-semibold max-w-xl mx-auto mb-10 drop-shadow-md">
+      Kami berlokasi di Jatinangor, siap melayani pemesanan dan pengiriman
+          untuk area sekitar.
+     </p>
+     <div class="flex flex-col md:flex-row justify-center gap-10 max-w-xl mx-auto mb-14" role="list">
+      <a aria-label="Lokasi Google Maps" class="flex items-center gap-5 bg-yellow-100 bg-opacity-20 rounded-3xl p-6 shadow-lg hover:bg-yellow-200 transition duration-300 text-yellow-900 font-semibold select-none" href="https://goo.gl/maps/7Xq6v7Xq6v7Xq6v7X" rel="noopener" target="_blank">
+       <i class="fas fa-map-marker-alt fa-3x">
+       </i>
+       <div class="text-left">
+        <p class="font-bold text-lg">
+         Alamat
+        </p>
+        <p>
+         Jatinangor, Sumedang, Jawa Barat
+        </p>
+       </div>
+      </a>
+      <a aria-label="Hubungi via WhatsApp" class="flex items-center gap-5 bg-yellow-100 bg-opacity-20 rounded-3xl p-6 shadow-lg hover:bg-yellow-200 transition duration-300 text-yellow-900 font-semibold select-none" href="https://wa.me/6281234567890" rel="noopener" target="_blank">
+       <i class="fab fa-whatsapp fa-3x">
+       </i>
+       <div class="text-left">
+        <p class="font-bold text-lg">
+         WhatsApp
+        </p>
+        <p>
+         +62 812-3456-7890
+        </p>
+       </div>
+      </a>
+      <a aria-label="Instagram DIMSUM" class="flex items-center gap-5 bg-yellow-100 bg-opacity-20 rounded-3xl p-6 shadow-lg hover:bg-yellow-200 transition duration-300 text-yellow-900 font-semibold select-none" href="https://instagram.com/dimsum_jatinangor" rel="noopener" target="_blank">
+       <i class="fab fa-instagram fa-3x">
+       </i>
+       <div class="text-left">
+        <p class="font-bold text-lg">
+         Instagram
+        </p>
+        <p>
+         @dimsum_jatinangor
+        </p>
+       </div>
+      </a>
+     </div>
+     <p class="flex items-center justify-center gap-4 text-lg font-semibold drop-shadow-lg select-none">
+      <i class="far fa-clock fa-lg">
+      </i>
+      Jam Operasional: Senin - Minggu, 08.00
+          - 20.00 WIB
+     </p>
+    </div>
+   </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-yellow-900 text-yellow-200 py-6 text-center text-sm font-semibold tracking-wide select-none">
+   © 2024 DIMSUM. All rights reserved.
+  </footer>
+  <script>
+   const menuBtn = document.getElementById("menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    menuBtn.addEventListener("click", () => {
+      const expanded =
+        menuBtn.getAttribute("aria-expanded") === "true" ? "false" : "true";
+      menuBtn.setAttribute("aria-expanded", expanded);
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+ </body>
+</html>
